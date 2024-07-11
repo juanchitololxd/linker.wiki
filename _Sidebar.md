@@ -1,1 +1,2 @@
 - [Home](https://github.com/co-eiv-devsecops/linker-1-app/wiki)
+- [How to use](https://github.com/co-eiv-devsecops/linker-1-app/wiki/How-to-use)
