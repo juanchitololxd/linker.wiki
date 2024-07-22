@@ -12,6 +12,6 @@ dictado en el periodo intersemestral 2024-I en la Escuela Colombiana de Ingenier
 
 Como el nombre del curso lo indica, linker esta pensado para poder ser desplegado en un ambiente de nube y poder analizar y
 experimentar el desarrollo de una aplicación nativa de la nube y el uso de distintas herramientas y prácticas que componen las metodologías DevSecOps.
-Durante el curos se detallaron diferentes técnicas y herramientas que fueron puestas en práctica durante el desarrollo de linker.
+Durante el curso se detallaron diferentes técnicas y herramientas que fueron puestas en práctica durante el desarrollo de linker.
 
 Dentro de nuestra wiki daremos mas detalle de las técnicas y herramientas asi como tambien como se compone linker y una guia de uso para que cualquier persona pueda descubrir y entender el proyecto.
