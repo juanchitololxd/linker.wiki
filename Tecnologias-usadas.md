@@ -1,5 +1,3 @@
-# Tecnologias usadas
-
 Linker se compone de un backend y un frontend, por lo tanto, cada uno usa distintas tecnologias para desarrollar cada uno de los objetivos de linker.
 
 ## Frontend
