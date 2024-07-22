@@ -1,6 +1,6 @@
 - [Inicio](https://github.com/co-eiv-devsecops/linker-1-app/wiki/Inicio)
 - [Tecnologias usadas](https://github.com/co-eiv-devsecops/linker-1-app/wiki/Tecnologias-usadas)
-- [Guia de uso](https://github.com/co-eiv-devsecops/linker-1-app/wiki/How-to-use)
+- [Guia de uso](https://github.com/co-eiv-devsecops/linker-1-app/wiki/Guia-de-uso)
 - [Arquitectura](https://github.com/co-eiv-devsecops/linker-1-app/wiki/Arquitectura)
 - [Tareas no automatizadas](https://github.com/co-eiv-devsecops/linker-1-app/wiki/Tareas-no-automatizadas)
 - [12 Principios](https://github.com/co-eiv-devsecops/linker-1-app/wiki/12-Principios)
