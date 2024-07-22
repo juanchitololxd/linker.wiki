@@ -1,2 +1,3 @@
 - [Home](https://github.com/co-eiv-devsecops/linker-1-app/wiki)
 - [How to use](https://github.com/co-eiv-devsecops/linker-1-app/wiki/How-to-use)
+- [12 Principios](https://github.com/co-eiv-devsecops/linker-1-app/wiki/12-Principios)
