@@ -20,7 +20,7 @@ Los pull request necesitan de una revision manual por parte de al menos dos inte
 
 ![image](https://github.com/user-attachments/assets/92be48e2-3b0b-4d35-8326-44e17a6fa77c)
 
-Para verificar que el ambiente de desarrollo se esta comportando como debe, solamente los integrantes del equipo de Linker lo pueden hacer, así como especificamos en la [Guía de uso](https://github.com/co-eiv-devsecops/linker-1-app/wiki/Guia-de-uso) es necesario hacer un port fordwarding para comprobar el funcionamiento de la misma o conectarse por ssh para revisar el estado de la misma.
+Para verificar que el ambiente de desarrollo se esta comportando como debe, solamente los integrantes del equipo de Linker lo pueden hacer, así como especificamos en la [Guía de uso](https://github.com/co-eiv-devsecops/linker-1-app/wiki/Guia-de-uso) es necesario hacer un port forwarding para comprobar el funcionamiento de la misma o conectarse por ssh para revisar el estado de la misma.
 
 ## Prometheus
 
