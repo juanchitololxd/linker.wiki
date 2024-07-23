@@ -59,3 +59,21 @@ Linker estará escuchando siempre en el puerto 8080, dentro de cada ambiente tam
 Linker en este momento no maneja concurrencia, todo es manejado como un solo proceso que reponde a la peticiones HTTP y luego realiza ciertos procesos a partir de esa petición.
 
 ## IX. Desechabilidad
+
+Linker es una aplicación pequeña que no requiere de mucho capcidad de computo y así mismo es capaz de ejecutarse rapidamente y de poderse parar sin ningun problema, además linker puede ser desplegado en varios entornos, pero es necesario poder tener en mente las conexiones a la base de datos para que sea capaz de funcionar correctamente.
+
+## X. Igualdad entre desarrollo y producción
+
+![image](https://github.com/user-attachments/assets/3f96fa1a-5a01-4e82-acb3-186cb54950f2)
+
+Como ya mencionamos anteriormente Linker dispone de dos ambientes, los cuales son iguales en cuanto a caracteristicas técnicas, la unica diferencia es que uno esta expuesto al acceso de los usuarios y el otro solo los desarrolladores pueden acceder a el.
+
+Como parte de la automatización de GitHub los depliegues se hacen primero en el ambiente de desarrollo para probar la funcionalidad y una vez es aprobado y verificado, entonces es desplegado en producción.
+
+## XI. Historiales
+
+![image](https://github.com/user-attachments/assets/7eae6aa0-b12c-4ee9-b1f6-a8a7618dc4cc)
+
+Linker tiene un directorio en donde almacenamos los logs de la aplicación, en los ambientes que tenemos a nuestra disposición, esta en la raiz del usuario Ubuntu, donde también se encuentra el ejecutable de Linker. Desde ahi podemos ver el registro de lo que sucede con la aplicación y sus problemas o historial de acciones.
+
+## XII. Administración de procesos
