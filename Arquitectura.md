@@ -14,7 +14,7 @@ El ambiente de desarrollo solo es accesible a través de ssh y solo los miembros
 
 Las máquinas virtuales de produccion y desarrollo tiene como OS Ubuntu y cada una de estas tiene 3 servicios:
 
-- Servicio de linker: puerto 8080
+- Servicio de Linker: puerto 8080
 - Servidor de Prometheus: puerto 9090
 - Servidor de Grafana: puerto 3000
 
