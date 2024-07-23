@@ -2,7 +2,7 @@
 
 Como parte de uno de los ejercicios que trabajamos en clase, realizamos un análisis postmortem de un error en otra aplicación, tenemos desplegado como una pagina haciendo uso de [GitHub Pages](https://pages.github.com).
 
-## ¿Qué es un analisis postmortem?
+## ¿Qué es un analisis Postmortem?
 
 *Un post mortem es una herramienta de análisis retrospectivo que se hace al final de un proyecto o proceso de desarrollo, o cualquier otra actividad creativa.*
 
