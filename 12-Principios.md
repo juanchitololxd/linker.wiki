@@ -77,3 +77,5 @@ Como parte de la automatización de GitHub los depliegues se hacen primero en el
 Linker tiene un directorio en donde almacenamos los logs de la aplicación, en los ambientes que tenemos a nuestra disposición, esta en la raiz del usuario Ubuntu, donde también se encuentra el ejecutable de Linker. Desde ahi podemos ver el registro de lo que sucede con la aplicación y sus problemas o historial de acciones.
 
 ## XII. Administración de procesos
+
+Ya que los dos ambientes disponibles son iguales, siempre realizamos las mismas acciones manuales en acada máquina, como por ejemplo los servidores de Prometheus y Grafana estan en cada ambiente y pueden ser accesibles de la misma forma. Al probar los comandos primero en desarrollo nos aseguramos que al momento de hacerlo en producción es poco probable que fallen o que se generen errores, ya que intentamos mantener los ambiente lo mas parecidos posible.
