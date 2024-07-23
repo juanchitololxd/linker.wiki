@@ -95,7 +95,7 @@ Una vez las pruebas pasaron, entonces realizamos el despliegue al ambiente de de
 
 ![image](https://github.com/user-attachments/assets/ee85cb31-a2bf-4607-b1e2-6d89fb1840c8)
 
-Para comprobar el funcionamiento de la aplicación en el ambiente de desarrollo es necesario realizar un port fordwarding hacia la maquina de desarrollo, este port fordwarding solo puede ser realizado por los integrantes del equipo de linker ya que es necesaria una llave para la conexion ssh.
+Para comprobar el funcionamiento de la aplicación en el ambiente de desarrollo es necesario realizar un port forwarding hacia la maquina de desarrollo, este port fordwarding solo puede ser realizado por los integrantes del equipo de linker ya que es necesaria una llave para la conexion ssh.
 
 Si el pull request es revisado por dos integrantes del equipo de linker este podrá ser introducido en la rama main y se realizara el mismo proceso de despliegue pero en el ambiente de producción.
 
