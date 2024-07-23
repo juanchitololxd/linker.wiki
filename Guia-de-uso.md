@@ -73,9 +73,33 @@ Nuestro workflow tiene dos pasos, una vez se hace un pull request hacia la rama 
 poder evitar problemas con la ejecución, luego de esto de comienza la trasferencia del ejecutable generado hacia nuestra maquina de desarrollo con la finalidad de probar los cambios en un ambiente controlado, y luego de que se comprueba que Linker funciona en el ambiente de desarrollo si se acepta el pull request 
 entonces se realizara el mismo proceso pero para el ambiente de producción.
 
-Los detalles de este proceso pueden ser vistos en los archivos [quilitycode.yml](https://github.com/co-eiv-devsecops/linker-1-app/blob/main/.github/workflows/qualitycode.yml) y [deploy.yml](https://github.com/co-eiv-devsecops/linker-1-app/blob/main/.github/workflows/deploy.yml)
+Ahora, explicando el proceso con mas detalle, tenemos lo siguiente:
+
+![image](https://github.com/user-attachments/assets/60fa65eb-365f-4f23-9972-1c95d4492de3)
+
+La anterior imagen es de un pipeline ejecutado por uno de nuestros integrantes, primero, se hace un set up del pipeline donde preparamos la variables de entorno y preparamos el ambiente para la compilacion y la ejecución de las pruebas.
+
+![image](https://github.com/user-attachments/assets/dbe59d5a-bc06-4f2f-8293-df9e60367fcd)
+
+Luego comprobamos que el código pueda compilarse y genere el ejecutable con el que se pude iniciar Linker:
+
+![image](https://github.com/user-attachments/assets/5c6444f2-58cb-4e79-ad6a-6630c59d52f6)
+
+Si el codigo pudo ser compilado ahora comprobamos la ejecución de las pruebas:
+
+![image](https://github.com/user-attachments/assets/64822278-efc5-4db0-8fb9-7ddeffb9b352)
+
+Una vez las pruebas pasaron, entonces realizamos el despliegue al ambiente de desarrollo:
+
+![image](https://github.com/user-attachments/assets/ee85cb31-a2bf-4607-b1e2-6d89fb1840c8)
+
+Para comprobar el funcionamiento de la aplicación en el ambiente de desarrollo es necesario realizar un port fordwarding hacia la maquina de desarrollo, este portfordwarding solo puede ser realizado por los integrantes del equipo de linker ya que es necesaria una llave para la conexion ssh.
+
+Si el pull request es revisado por dos integrantes del equipo de linker este podrá ser introducido en la rama main y se realizara el mismo proceso de despliegue pero en el ambiente de producción.
 
 Si todo está bien podemos comprobar que [Linker](http://1.unli.ink) funciona.
+
+Los detalles de este proceso pueden ser vistos en los archivos [quilitycode.yml](https://github.com/co-eiv-devsecops/linker-1-app/blob/main/.github/workflows/qualitycode.yml) y [deploy.yml](https://github.com/co-eiv-devsecops/linker-1-app/blob/main/.github/workflows/deploy.yml)
 
 ## ¿Cómo ayudar en el desarrollo?
 
