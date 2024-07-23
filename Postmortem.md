@@ -1,6 +1,6 @@
 ![image](https://github.com/user-attachments/assets/8a705f74-ed90-4bc0-ac9d-df23e8743e62)
 
-Como parte de uno de los ejercicios que trabajamos en clase, realizamos un análisis postmortem de un error en otra aplicación, tenemos desplegado como una pagina haciendo uso de [GitHub Pages](https://pages.github.com).
+Como parte de uno de los ejercicios que trabajamos en clase, realizamos un análisis postmortem de un error en otra aplicación, tenemos desplegado el análisis como una página haciendo uso de [GitHub Pages](https://pages.github.com).
 
 ## ¿Qué es un analisis Postmortem?
 
