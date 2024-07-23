@@ -26,7 +26,7 @@ Para verificar que el ambiente de desarrollo se esta comportando como debe, sola
 
 ![image](https://github.com/user-attachments/assets/8d074716-a62a-4c9f-a360-1a4e5f7eac32)
 
-Prometheus nos ayuda con las métricas de la aplicación, pero para su correcto funcionamiento es necesario tener un servidor en funcionamiento, en este caso las dos maquinas virtuales que tenemos tienen un servidor de Prometheus instalado y en funcionamiento que esta almacenando la informacion de Linker, en caso de que haya algun problema con las metricas es necesario conectarse a las máquinas virtuales por medio de ssh para poder evaluar el problema y hallar una solución.
+Prometheus nos ayuda con las métricas de la aplicación, pero para su correcto funcionamiento es necesario tener un servidor en funcionamiento, en este caso las dos maquinas virtuales que tenemos tienen un servidor de Prometheus instalado y en funcionamiento que esta almacenando la informacion de Linker, en caso de que haya algun problema con las metricas es necesario conectarse a las máquinas virtuales por medio de ssh para poder evaluar el problema y hallar una solución. Algunas veces el servicio de Prometheus se detiene solo, por lo que es necesario ir al directorio ```/home/ubuntu/prometheus/prometheus-2.53.1.linux-amd64``` y usar ```./prometheus &```
 
 ## Grafana
 
