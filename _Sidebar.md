@@ -1,4 +1,4 @@
-- [Inicio](https://github.com/co-eiv-devsecops/linker-1-app/wiki/Inicio)
+- [Inicio](https://github.com/co-eiv-devsecops/linker-1-app/wiki/Home)
 - [Tecnologias usadas](https://github.com/co-eiv-devsecops/linker-1-app/wiki/Tecnologias-usadas)
 - [Guia de uso](https://github.com/co-eiv-devsecops/linker-1-app/wiki/Guia-de-uso)
 - [Arquitectura](https://github.com/co-eiv-devsecops/linker-1-app/wiki/Arquitectura)
